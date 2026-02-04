@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Important Question 😳</title>
+  <style>
+    body {
+      background: linear-gradient(to right, #ffecd2, #fcb69f);
+      font-family: Comic Sans MS, cursive;
+      text-align: center;
+      padding-top: 100px;
+    }
+
+    h1 {
+      font-size: 40px;
+      color: #ff0066;
+    }
+
+    h2 {
+      color: #333;
+    }
+
+    button {
+      padding: 12px 25px;
+      font-size: 18px;
+      margin: 20px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+
+    #yes {
+      background-color: #28a745;
+      color: white;
+    }
+
+    #no {
+      background-color: #dc3545;
+      color: white;
+      position: absolute;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🚨 Warning 🚨</h1>
+  <h2>Ek bahut important sawal hai 😌</h2>
+  <h2>Mujhse friendship + unlimited jokes chalegi? 😂❤️</h2>
+
+  <button id="yes" onclick="yesClicked()">Yes 😍</button>
+  <button id="no" onmouseover="moveButton()">No 🙄</button>
+
+  <script>
+    function yesClicked() {
+      alert("Yayyy! 🎉 Ab party meri taraf se 🍕😄");
+    }
+
+    function moveButton() {
+      let x = Math.random() * (window.innerWidth - 100);
+      let y = Math.random() * (window.innerHeight - 50);
+      document.getElementById("no").style.left = x + "px";
+      document.getElementById("no").style.top = y + "px";
+    }
+  </script>
+
+</body>
+</html>
